@@ -4,7 +4,7 @@
 
 This service tracks software deployments, advisories and the risk that remains open. The dashboard shows current exposure. Historical queries let you compare the state on a given day with what was known at the time.
 
-**[Run Stage 4](stage-4/RUN.md) · [Read the factory design](FACTORY.md) · [Inspect the mandates](mandates/) · [View the preparation workspace](https://github.com/gireesh7014/DarkFactory)**
+**[Run Stage 4](stage-4/RUN.md) · [Factory design](FACTORY.md) · [Seat mandates](mandates/) · [Full BAND session](room.json) · [Preparation workspace](https://github.com/gireesh7014/DarkFactory)**
 
 ## Start the service
 
@@ -43,3 +43,5 @@ The totals are cumulative results from the organizer’s published isolated chec
 | Aaditya | Execution environment, model infrastructure, testing and evaluation |
 
 The seven application commits preserve the original BAND Implementer history, including the candidates rejected during review. [FACTORY.md](FACTORY.md) records the decisions, repairs, runtime settings, costs and service interruption. [usage.json](usage.json) contains the official collector output. It does not measure Copilot sessions.
+
+The [full session export](room.json) contains 1,603 events. Search for `REJECT stage 2` to see the first repair or `FINAL stage 4` to locate the accepted revision, folder tree and isolated report.

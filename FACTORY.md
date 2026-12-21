@@ -37,7 +37,7 @@ Stage 2 illustrates why the team checked the highest contiguous stage. The first
 
 ## Time, cost and operator actions
 
-The room contains 92 text messages, including four human stage dispatches. The first dispatch was at 21:16:30 UTC on 20 December 2026. The Stage 4 FINAL was at 23:14:41 UTC. This **1 h 58 min 11 s** interval includes pauses. The full room timestamps are the source for official delivery time.
+The [full BAND export](room.json) contains 1,603 events and 92 text messages, including four human stage dispatches. On 20 December 2026 the first and last agent events were at 21:14:47 and 23:14:42 UTC. That span was **1 h 59 min 55 s** including pauses. Within it, the first dispatch at 21:16:30 to the Stage 4 FINAL at 23:14:41 took **1 h 58 min 11 s**.
 
 The team used the Copilot Free allowance with no paid model route selected. The [official collector](usage.json) returned zero supported sessions because it covers Claude Code and Codex. It provides no Copilot token total or independent billing measurement.
 
