@@ -39,7 +39,7 @@ Stage 2 illustrates why the team checked the highest contiguous stage. The first
 
 The [full BAND export](room.json) contains 1,603 events and 92 text messages, including four human stage dispatches. On 20 December 2026 the first and last agent events were at 21:14:47 and 23:14:42 UTC. That span was **1 h 59 min 55 s** including pauses. Within it, the first dispatch at 21:16:30 to the Stage 4 FINAL at 23:14:41 took **1 h 58 min 11 s**.
 
-The team used the Copilot Free allowance with no paid model route selected. The [official collector](usage.json) returned zero supported sessions because it covers Claude Code and Codex. It provides no Copilot token total or independent billing measurement.
+The team used the Copilot Free allowance with no paid model route selected. BAND displayed **$0.00** for this room. The [official collector](usage.json) returned zero supported sessions because it covers Claude Code and Codex. It provides no Copilot token total or independent billing measurement.
 
 - The operator adjusted the evidence reader for message boundaries, exact resends, repeated headings and status recaps. The room text stayed unchanged. Stage 3’s first handoff was labeled FIXED. Each part identified the same full commit in the body.
 - After Stage 2 closed, the operator moved an untracked copy of the delivered FINAL outside the checkout. No stage files were edited.
@@ -47,6 +47,8 @@ The team used the Copilot Free allowance with no paid model route selected. The 
 - After the last FINAL, all three sessions were set back to interactive approval.
 
 ## Independent verification
+
+The first GitHub clone at `0e2bebb` reproduced the accepted folder trees. In the all-folder isolated run, the first three folders passed their required suites. The fourth passed 31/32 checks. A request to `POST /acceptances` missed the one-second deadline in the small-quarter scenario. The harness claimed Stage 4 but reported 3 as the highest contiguous stage on this run. The accepted code was left frozen.
 
 Run these commands from the organizer’s release directory with the result repository checked out alongside the release. Choose an unused output directory for each check.
 

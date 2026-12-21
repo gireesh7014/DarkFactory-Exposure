@@ -26,14 +26,14 @@ python -m unittest -v test_server.py
 
 Each folder is a self-contained service with its own source, tests, Dockerfile and startup guide. Start from the linked guide for the version you want. Use a separate data volume per stage.
 
-| Stage | What changed | Accepted revision | Published checks |
+| Stage | What changed | Accepted revision | BAND run |
 | --- | --- | --- | ---: |
 | [1 · Service](stage-1/RUN.md) | HTTP API and durable SQLite storage | `30f9702` | 8/8 |
 | [2 · Dashboard](stage-2/RUN.md) | Browser view and ecosystem filters | `9a2f3f5` | 20/20 |
 | [3 · Dependencies](stage-3/RUN.md) | Dependency paths and historical state with `as_of` | `766a3ee` | 26/26 |
 | [4 · Revisions](stage-4/RUN.md) | Late scans, revised advisories, risk acceptance and historical knowledge with `known` | `203a6a6` | 32/32 |
 
-The totals are cumulative results from the organizer’s published isolated checks. The organizer’s full evaluation determines the competition score.
+The totals are cumulative results from the organizer’s published isolated checks during BAND review. **Stage 4 is timing-sensitive.** A later GitHub clone passed 31/32 when `POST /acceptances` exceeded the one-second limit. The organizer’s full evaluation determines the competition score.
 
 ## Team and evidence
 
